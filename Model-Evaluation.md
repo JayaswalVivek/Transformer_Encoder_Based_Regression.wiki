@@ -6,7 +6,7 @@
 5. N_Dim_Feedfwd: Number of dimensions for the feed-forward network (FFN) in a TE layer
 6. Decoder_FFN: Width of the FFN that acts as the decoder with comma-separate values for the number of nodes in a hidden/output layer 
 7. Pos_Enc_Dropout_Rate: Dropout rate for positional embedding
-8. RMSE: Root Mean Square Value for Kaggle's reading comprehension task
+8. RMSE: Root Mean Square Error for Kaggle's reading comprehension task
 9. N_Model_Param: Total number of model parameters
 
 **Table 1: Change in RMSE value owing to a change in the number of model parameters and/or architecture**
