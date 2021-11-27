@@ -1,3 +1,14 @@
+**Notation**
+1. N_Dim: Number of input dimensions i.e., the length of the GLoVE embedding vector
+2. N_Heads: Number of self-attention heads in a transformer encoder (TE) layer
+3. N_Layers: Number of TE layers
+4. TE_Dropout_Rate: Dropout rate for a TE layer
+5. N_Dim_Feedfwd: Dimension of the feed-forward network (FFN) in a TE layer
+6. Decoder_FFN: Width of the FFN that acts as the decoder with comma-separate values for the number of nodes in a hidden/output layer 
+7. Pos_Encoding_Dropout_Rate: Dropout rate for positional embedding
+8. RMSE: Root Mean Square Value for the reading comprehension task
+9. N_Model_Param: Total number of model parameters
+
 **Table 1: Change in RMSE value owing to a change in the number of model parameters and/or architecture**
 
 |S. No.|	N_Dim|	N_Heads|	N_Layers|	TE_Dropout_Rate|	N_Dim_Feedfwd|	Decoder_FFN|	Pos_Encoding_Dropout_Rate|	RMSE|	N_Model_Param|	
@@ -16,14 +27,3 @@
 2| 200| 1| 1| 0.1| 1024| 30, 10, 1| 0.1| 0.698| 1151199
 3| 200| 1| 1| 0.1| 512| 30, 10, 1| 0.1| 0.693| 740575
 4| 200| 1| 1| 0.1| 256| 30, 10, 1| 0.1| 0.690| 535263
-
-**Notation**
-1. N_Dim: Number of input dimensions i.e., the length of the GLoVE embedding vector
-2. N_Heads: Number of self-attention heads in a transformer encoder (TE) layer
-3. N_Layers: Number of TE layers
-4. TE_Dropout_Rate: Dropout rate for a TE layer
-5. N_Dim_Feedfwd: Dimension of the feed-forward network (FFN) in a TE layer
-6. Decoder_FFN: Width of the FFN that acts as the decoder with comma-separate values for the number of nodes in a hidden/output layer 
-7. Pos_Encoding_Dropout_Rate: Dropout rate for positional embedding
-8. RMSE: Root Mean Square Value for the reading comprehension task
-9. N_Model_Param: Total number of model parameters
