@@ -9,7 +9,7 @@
 8. RMSE: Root Mean Square Error
 9. N_Model_Param: Total number of model parameters
 
-**Table 1: RMSE values for various model architectures where each model architecture corresponds to a unique combination of N_Dim and N_Dim_Feedfwd) . The input data set of 2146 observations was split into training and test sets in the ratio 7:3 and the RMSE values were obtained using the test set.**
+**Table 1: RMSE values for various model architectures where each model architecture corresponds to a unique combination of N_Dim and N_Dim_Feedfwd values. The input data set of 2146 observations was split into training and test sets in the ratio 7:3 and the RMSE values were obtained using the test set.**
 
 |S. No.|	N_Dim|	N_Heads|	N_Layers|	TE_Dropout_Rate|	N_Dim_Feedfwd|	Decoder_FFN|	Pos_Enc_Dropout_Rate|	RMSE|	N_Model_Param|	
 | --- |	--- | --- | --- |	--- | --- | --- |	--- | --- | --- |
